@@ -1,19 +1,17 @@
 package com.example.oneToMany.DTO;
 
-import com.example.oneToMany.entity.Employee;
-
 import java.util.List;
 
 public class DepartmentDTO {
     private int id;
     private String name;
     private String location;
-    private List<EmployeeDTO> employees;
+    private List<EmployeeDpDTO> employees;
 
     public DepartmentDTO() {
     }
 
-    public DepartmentDTO(int id, String name, String location, List<EmployeeDTO> employees) {
+    public DepartmentDTO(int id, String name, String location, List<EmployeeDpDTO> employees) {
         this.id = id;
         this.name = name;
         this.location = location;
@@ -44,11 +42,11 @@ public class DepartmentDTO {
         this.location = location;
     }
 
-    public List<EmployeeDTO> getEmployees() {
+    public List<EmployeeDpDTO> getEmployees() {
         return employees;
     }
 
-    public void setEmployees(List<EmployeeDTO> employees) {
+    public void setEmployees(List<EmployeeDpDTO> employees) {
         this.employees = employees;
     }
 }

@@ -9,10 +9,10 @@ public class Employee {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
-    @Column(name = "name", nullable = false)
+    @Column(name = "name", length = 255, nullable = false)
     private String name;
 
-    @Column(name = "position")
+    @Column(name = "position", length = 100)
     private String position;
 
     @Column(name = "salary")
@@ -23,6 +23,13 @@ public class Employee {
     private Department department;
 
     public Employee() {
+    }
+
+    public Employee(String name, String position, double salary, Department department) {
+        this.name = name;
+        this.position = position;
+        this.salary = salary;
+        this.department = department;
     }
 
     public int getId() {

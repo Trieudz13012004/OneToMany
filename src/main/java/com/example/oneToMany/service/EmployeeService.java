@@ -39,7 +39,14 @@ public class EmployeeService {
         return employeeDTOs;
     }
 
-    //  POST  /employee/{id}
+    // Thêm employee cho phòng ban cụ thể
+    //  POST  /employee
+    // {
+    //    "name": "Nguyen Thi Mười",
+    //    "position": "FIFA Specialist",
+    //    "salary": 1000.0,
+    //    "departmentId": 6
+    //}
     public void createEmployee(CreateEmployeeDTO dto) {
         Employee employee = new Employee();
         employee.setName(dto.getName());
